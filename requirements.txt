@@ -1,0 +1,5 @@
+aiogram==3.4.1
+APScheduler==3.10.4
+pytz
+aiohttp==3.9.5
+aiofiles==23.2.1
